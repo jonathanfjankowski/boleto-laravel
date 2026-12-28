@@ -1,5 +1,7 @@
 [![build](https://github.com/jonathanfjankowski/boleto-laravel/actions/workflows/build.yml/badge.svg)](https://github.com/jonathanfjankowski/boleto-laravel/actions/workflows/build.yml)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Packagist](https://img.shields.io/packagist/v/jonathanfjankowski/boleto-laravel)](https://packagist.org/packages/jonathanfjankowski/boleto-laravel)
+[![Downloads](https://img.shields.io/packagist/dt/jonathanfjankowski/boleto-laravel)](https://packagist.org/packages/jonathanfjankowski/boleto-laravel)
+[![license](https://img.shields.io/packagist/l/jonathanfjankowski/boleto-laravel)](LICENSE)
 
 # Boleto Laravel
 
@@ -24,15 +26,7 @@ Biblioteca para geração de boletos, remessas CNAB (240/400) e leitura de retor
 composer require jonathanfjankowski/boleto-laravel
 ```
 
-Enquanto o pacote não estiver no Packagist, declare o repositório VCS no `composer.json`:
-
-```json
-{
-    "repositories": [
-        { "type": "vcs", "url": "https://github.com/jonathanfjankowski/boleto-laravel" }
-    ]
-}
-```
+Disponível no [Packagist](https://packagist.org/packages/jonathanfjankowski/boleto-laravel).
 
 ## Uso
 
