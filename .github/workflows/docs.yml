@@ -27,7 +27,7 @@ jobs:
       - name: Build docs
         run: |
           pip install -q sphinx sphinx-rtd-theme
-          sphinx -b html docs/source docs/_build/html
+          python -m sphinx -b html docs/source docs/_build/html
           touch docs/_build/html/.nojekyll
 
       - name: Publish to gh-pages
