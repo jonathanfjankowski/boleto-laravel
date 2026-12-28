@@ -1,4 +1,4 @@
-Laravel Boleto's Docs
+Boleto Laravel — Documentação
 =====================
 
 .. toctree::
