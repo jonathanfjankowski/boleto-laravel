@@ -5,15 +5,18 @@
 
 Biblioteca para geração de boletos, remessas CNAB (240/400) e leitura de retorno para Laravel.
 
-- **PHP:** ^8.3
-- **Laravel:** ^13.0
+- **PHP:** ^7.4 (com Laravel 8) ou ^8.3 (com Laravel 13)
+- **Laravel:** ^8.0 ou ^13.0
 
-> **Decisão de suporte (registrada):** esta linha principal **não** suporta
-> PHP 7.x. O PHP 7.4 está EOL desde 2022 e o Laravel 8 (último compatível com
-> PHP 7.4) sem patches de segurança desde 2023 — manter retrocompatibilidade
-> exigiria pinar esse stack morto e manutenção dupla (CI, dependências e
-> backport de correções CNAB). Se um ambiente legado em PHP 7.4 surgir, ele
-> deve ser atendido por uma branch `legacy` separada, sem rebaixar esta linha.
+| PHP | Laravel | PHPUnit (dev) |
+|---|---|---|
+| 7.4 | 8.x | ^9.5 |
+| ^8.3 | 13.x | ^12.0 |
+
+> **Nota:** PHP 8.0–8.2 ficam fora intencionalmente (nem o Laravel 8 os
+> recomenda, nem o 13 os aceita). O stack PHP 7.4/Laravel 8 está EOL
+> (2022/2023) e sem patches de segurança — mantido para ambientes legados
+> existentes; prefira PHP ^8.3/Laravel ^13 em instalações novas.
 
 ## Instalação
 

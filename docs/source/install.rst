@@ -4,16 +4,13 @@ Installation
 **Requirements**
 
 - `Intl Extension <http://php.net/manual/pt_BR/book.intl.php>`_
-- PHP ^8.3
-- Laravel ^13.0
+- PHP 7.4 with Laravel 8, or PHP ^8.3 with Laravel ^13
 
 .. note::
-   PHP 7.x is intentionally **not** supported on this branch: PHP 7.4 is EOL
-   since 2022 and Laravel 8 (the last release compatible with PHP 7.4) has
-   received no security patches since 2023. Keeping PHP 7 support would pin
-   the package to that dead stack and double the maintenance (CI matrix,
-   dependencies and CNAB fix backports). A legacy PHP 7.4 environment, if
-   needed, should be served by a separate ``legacy`` branch.
+   PHP 8.0-8.2 are intentionally not supported. The PHP 7.4/Laravel 8 stack
+   is EOL (2022/2023) and receives no security patches; it is kept for
+   existing legacy environments — prefer PHP ^8.3/Laravel ^13 for new
+   installations.
 
 
 At the command line::
