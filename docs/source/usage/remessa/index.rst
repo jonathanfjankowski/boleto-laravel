@@ -69,7 +69,7 @@ All banks have the same methods for file generation. What changes are the fields
 
 .. seealso::
 
-   `API send docs <https://jonathanfjankowski.github.io/boleto-laravel/namespace-JonathanFjankowski.LaravelBoleto.Cnab.Remessa.html>`_
+   `Remittance (CNAB) source code <https://github.com/jonathanfjankowski/boleto-laravel/tree/main/src/Cnab/Remessa>`_
       Documentation for return objects.
 
    `Examples <https://github.com/jonathanfjankowski/boleto-laravel/tree/master/exemplos>`_

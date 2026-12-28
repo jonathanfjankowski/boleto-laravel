@@ -250,7 +250,7 @@ The return object implements ``SeekableIterator``, so you can do a foreach on th
 
 .. seealso::
 
-   `API return docs <https://jonathanfjankowski.github.io/boleto-laravel/namespace-JonathanFjankowski.LaravelBoleto.Cnab.Retorno.html>`_
+   `Return (CNAB) source code <https://github.com/jonathanfjankowski/boleto-laravel/tree/main/src/Cnab/Retorno>`_
       Documentation for return objects.
 
    `Examples <https://github.com/jonathanfjankowski/boleto-laravel/tree/master/exemplos>`_

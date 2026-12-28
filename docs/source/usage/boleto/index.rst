@@ -46,7 +46,7 @@ All banks have information that is shared such as:
 
 .. seealso::
 
-   `API bill docs <https://jonathanfjankowski.github.io/boleto-laravel/namespace-JonathanFjankowski.LaravelBoleto.Boleto.html>`_
+   `Boleto source code <https://github.com/jonathanfjankowski/boleto-laravel/tree/main/src/Boleto>`_
       Documentation for return objects.
 
    `Examples <https://github.com/jonathanfjankowski/boleto-laravel/tree/master/exemplos>`_
