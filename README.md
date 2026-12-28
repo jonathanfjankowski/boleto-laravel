@@ -8,6 +8,13 @@ Biblioteca para geração de boletos, remessas CNAB (240/400) e leitura de retor
 - **PHP:** ^8.3
 - **Laravel:** ^13.0
 
+> **Decisão de suporte (registrada):** esta linha principal **não** suporta
+> PHP 7.x. O PHP 7.4 está EOL desde 2022 e o Laravel 8 (último compatível com
+> PHP 7.4) sem patches de segurança desde 2023 — manter retrocompatibilidade
+> exigiria pinar esse stack morto e manutenção dupla (CI, dependências e
+> backport de correções CNAB). Se um ambiente legado em PHP 7.4 surgir, ele
+> deve ser atendido por uma branch `legacy` separada, sem rebaixar esta linha.
+
 ## Instalação
 
 ```bash
