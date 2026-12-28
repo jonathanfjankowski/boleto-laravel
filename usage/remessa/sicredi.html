@@ -1,0 +1,184 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sicredi &mdash; Boleto Laravel 0.7.1 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=5a057da9"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Retorno" href="../retorno/index.html" />
+    <link rel="prev" title="Santander" href="santander.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            Boleto Laravel
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../install.html">Installation</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">Usage</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../beneficiario.html">Beneficiário</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../pagador.html">Pagador</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../boleto/index.html">Boleto</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html">Remessa</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="bancoob.html">Bancoob</a></li>
+<li class="toctree-l3"><a class="reference internal" href="banrisul.html">Banrisul</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bancobrasil.html">Banco do Brasil</a></li>
+<li class="toctree-l3"><a class="reference internal" href="banconordeste.html">Banco do Nordeste</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bradesco.html">Bradesco</a></li>
+<li class="toctree-l3"><a class="reference internal" href="caixa.html">Caixa Econômica Federal</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hsbc.html">HSBC</a></li>
+<li class="toctree-l3"><a class="reference internal" href="itau.html">Itaú</a></li>
+<li class="toctree-l3"><a class="reference internal" href="santander.html">Santander</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Sicredi</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../retorno/index.html">Retorno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../utilities.html">Utilities</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../license.html">License</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../support.html">Support</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">Boleto Laravel</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">Usage</a></li>
+          <li class="breadcrumb-item"><a href="index.html">Remessa</a></li>
+      <li class="breadcrumb-item active">Sicredi</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/usage/remessa/sicredi.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="sicredi">
+<h1>Sicredi<a class="headerlink" href="#sicredi" title="Link to this heading"></a></h1>
+<p>This bank has the following mandatory fields:</p>
+<dl class="field-list simple">
+<dt class="field-odd">idremessa<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Sequence number of send. (size: 7)</p>
+</dd>
+<dt class="field-even">agencia<span class="colon">:</span></dt>
+<dd class="field-even"><p>Account keeping agency. (size: 4)</p>
+</dd>
+<dt class="field-odd">conta<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Account number. (size: 5)</p>
+</dd>
+<dt class="field-even">codigoCliente<span class="colon">:</span></dt>
+<dd class="field-even"><p>Customer/Beneficiary code with the banking institution. Generally, the customer code is the same as the account number without the check digit, but in cases such as changing an account between branches, that number changes. (size: 5)</p>
+</dd>
+</dl>
+<div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="c1">// for 400 positions</span>
+<span class="nv">$send</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">JonathanFjankowski\LaravelBoleto\Cnab\Remessa\Cnab400\Banco\Sicredi</span><span class="p">;</span>
+
+<span class="c1">// Or, for 240 positions</span>
+<span class="nv">$send</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">JonathanFjankowski\LaravelBoleto\Cnab\Remessa\Cnab240\Banco\Sicredi</span><span class="p">;</span>
+
+<span class="nv">$send</span><span class="o">-&gt;</span><span class="na">setBeneficiario</span><span class="p">(</span><span class="nv">$beneficiario</span><span class="p">)</span>
+    <span class="o">-&gt;</span><span class="na">setIdremessa</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+    <span class="o">-&gt;</span><span class="na">setCarteira</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+    <span class="o">-&gt;</span><span class="na">setAgencia</span><span class="p">(</span><span class="mi">1111</span><span class="p">)</span>
+    <span class="o">-&gt;</span><span class="na">setConta</span><span class="p">(</span><span class="mi">22222</span><span class="p">)</span>
+    <span class="o">-&gt;</span><span class="na">setCodigoCliente</span><span class="p">(</span><span class="mi">12345</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>Or, Simply:</p>
+<div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="nv">$sendArray</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">'beneficiario'</span> <span class="o">=&gt;</span> <span class="nv">$beneficiario</span><span class="p">,</span>
+    <span class="s1">'idremessa'</span> <span class="o">=&gt;</span> <span class="mi">1</span><span class="p">,</span>
+    <span class="s1">'carteira'</span> <span class="o">=&gt;</span> <span class="mi">1</span><span class="p">,</span>
+    <span class="s1">'agencia'</span> <span class="o">=&gt;</span> <span class="mi">1111</span><span class="p">,</span>
+    <span class="s1">'conta'</span> <span class="o">=&gt;</span> <span class="mi">22222</span><span class="p">,</span>
+    <span class="s1">'codigoCliente'</span> <span class="o">=&gt;</span> <span class="mi">12345</span><span class="p">,</span>
+<span class="p">];</span>
+
+<span class="c1">// for 400 positions</span>
+<span class="nv">$send</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">JonathanFjankowski\LaravelBoleto\Cnab\Remessa\Cnab400\Banco\Sicredi</span><span class="p">(</span><span class="nv">$sendArray</span><span class="p">);</span>
+
+<span class="c1">// Or, for 240 positions</span>
+<span class="nv">$send</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">JonathanFjankowski\LaravelBoleto\Cnab\Remessa\Cnab240\Banco\Sicredi</span><span class="p">(</span><span class="nv">$sendArray</span><span class="p">);</span>
+</pre></div>
+</div>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p>To generate the file see the <a class="reference internal" href="index.html#send"><span class="std std-ref">Remessa</span></a> session.</p>
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="santander.html" class="btn btn-neutral float-left" title="Santander" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../retorno/index.html" class="btn btn-neutral float-right" title="Retorno" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Jonathan Jankowski.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

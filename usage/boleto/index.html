@@ -1,0 +1,240 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boleto &mdash; Boleto Laravel 0.7.1 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=5a057da9"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Bancoob" href="bancoob.html" />
+    <link rel="prev" title="Pagador" href="../pagador.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            Boleto Laravel
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../install.html">Installation</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">Usage</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../beneficiario.html">Beneficiário</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../pagador.html">Pagador</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Boleto</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="bancoob.html">Bancoob</a></li>
+<li class="toctree-l3"><a class="reference internal" href="banrisul.html">Banrisul</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bancobrasil.html">Banco do Brasil</a></li>
+<li class="toctree-l3"><a class="reference internal" href="banconordeste.html">Banco do Nordeste</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bradesco.html">Bradesco</a></li>
+<li class="toctree-l3"><a class="reference internal" href="caixa.html">Caixa Econômica Federal</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hsbc.html">HSBC</a></li>
+<li class="toctree-l3"><a class="reference internal" href="itau.html">Itaú</a></li>
+<li class="toctree-l3"><a class="reference internal" href="santander.html">Santander</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sicredi.html">Sicredi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="render.html">Render</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../remessa/index.html">Remessa</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../retorno/index.html">Retorno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../utilities.html">Utilities</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../license.html">License</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../support.html">Support</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">Boleto Laravel</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">Usage</a></li>
+      <li class="breadcrumb-item active">Boleto</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/usage/boleto/index.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="boleto">
+<span id="bill"></span><h1>Boleto<a class="headerlink" href="#boleto" title="Link to this heading"></a></h1>
+<p>All banks have information that is shared such as:</p>
+<dl class="field-list simple">
+<dt class="field-odd">logo<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Path with logo image. [default: Without logo]</p>
+</dd>
+<dt class="field-even">carteira<span class="colon">:</span></dt>
+<dd class="field-even"><p>Bank contracts.</p>
+</dd>
+<dt class="field-odd">dataVencimento<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Date the bill expires.</p>
+</dd>
+<dt class="field-even">dataDesconto<span class="colon">:</span></dt>
+<dd class="field-even"><p>Maximum date for granting the discount. [default: <code class="docutils literal notranslate"><span class="pre">dataVencimento</span></code>]</p>
+</dd>
+<dt class="field-odd">dataDocumento<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Bill date. [default: today]</p>
+</dd>
+<dt class="field-even">dataProcessamento<span class="colon">:</span></dt>
+<dd class="field-even"><p>Creation date bill. [default: today]</p>
+</dd>
+<dt class="field-odd">desconto<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Bill discount amount.</p>
+</dd>
+<dt class="field-even">valor<span class="colon">:</span></dt>
+<dd class="field-even"><p>Bill amount.</p>
+</dd>
+<dt class="field-odd">multa<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Percentage of fee to be charged (per month). [default: false]</p>
+</dd>
+<dt class="field-even">juros<span class="colon">:</span></dt>
+<dd class="field-even"><p>Percentage of interest to be charged (per month). [default: false]</p>
+</dd>
+<dt class="field-odd">jurosApos<span class="colon">:</span></dt>
+<dd class="field-odd"><p>How many days after expired will be charged the interest. [default: 0]</p>
+</dd>
+<dt class="field-even">diasProtesto<span class="colon">:</span></dt>
+<dd class="field-even"><p>How many days after expired will be protested. [default: 0]</p>
+</dd>
+<dt class="field-odd">numero<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Bill number. (Will be used to generate the <code class="docutils literal notranslate"><span class="pre">Nosso</span> <span class="pre">Número</span></code>)</p>
+</dd>
+<dt class="field-even">numeroDocumento<span class="colon">:</span></dt>
+<dd class="field-even"><p>Your internal bill number.</p>
+</dd>
+<dt class="field-odd">numeroControle<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Any control that you may have, the same one sent will be returned in <a class="reference internal" href="../retorno/index.html#return"><span class="std std-ref">Retorno</span></a></p>
+</dd>
+<dt class="field-even">descricaoDemonstrativo<span class="colon">:</span></dt>
+<dd class="field-even"><p>Texts that will be shown in the bill <code class="docutils literal notranslate"><span class="pre">Demonostrativo</span></code> field.</p>
+</dd>
+<dt class="field-odd">instrucoes<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Texts that will be shown in the bill <code class="docutils literal notranslate"><span class="pre">Instruções</span> <span class="pre">ao</span> <span class="pre">caixa</span></code> field.</p>
+</dd>
+<dt class="field-even">instrucoesImpressao<span class="colon">:</span></dt>
+<dd class="field-even"><p>Texts that will be shown at the top of the bill with instructions for printing or anything else you want to communicate.</p>
+</dd>
+<dt class="field-odd">aceite<span class="colon">:</span></dt>
+<dd class="field-odd"><p>If the bill is accepted by the customer. [default: N]</p>
+</dd>
+<dt class="field-even">especieDoc<span class="colon">:</span></dt>
+<dd class="field-even"><p>Kind of bill. (Usually <code class="docutils literal notranslate"><span class="pre">DM</span> <span class="pre">-</span> <span class="pre">Duplicata</span> <span class="pre">Mercantil</span></code>) [default: DM]</p>
+</dd>
+<dt class="field-odd">pagador<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The <a class="reference internal" href="../pagador.html#payer"><span class="std std-ref">Pagador</span></a>.</p>
+</dd>
+<dt class="field-even">beneficiario<span class="colon">:</span></dt>
+<dd class="field-even"><p>The <a class="reference internal" href="../beneficiario.html#recipient"><span class="std std-ref">Beneficiário</span></a></p>
+</dd>
+</dl>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Special features of banks</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="bancoob.html">Bancoob</a></li>
+<li class="toctree-l1"><a class="reference internal" href="banrisul.html">Banrisul</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bancobrasil.html">Banco do Brasil</a></li>
+<li class="toctree-l1"><a class="reference internal" href="banconordeste.html">Banco do Nordeste</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bradesco.html">Bradesco</a></li>
+<li class="toctree-l1"><a class="reference internal" href="caixa.html">Caixa Econômica Federal</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hsbc.html">HSBC</a></li>
+<li class="toctree-l1"><a class="reference internal" href="itau.html">Itaú</a></li>
+<li class="toctree-l1"><a class="reference internal" href="santander.html">Santander</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sicredi.html">Sicredi</a></li>
+<li class="toctree-l1"><a class="reference internal" href="render.html">Render</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="render.html#pdf">PDF</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="render.html#render-individually">Render individually</a></li>
+<li class="toctree-l3"><a class="reference internal" href="render.html#render-multiple">Render multiple</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="render.html#html">HTML</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="render.html#id4">Render individually</a></li>
+<li class="toctree-l3"><a class="reference internal" href="render.html#id5">Render multiple</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<dl class="simple">
+<dt><a class="reference external" href="https://github.com/jonathanfjankowski/boleto-laravel/tree/main/src/Boleto">Boleto source code</a></dt><dd><p>Documentation for return objects.</p>
+</dd>
+<dt><a class="reference external" href="https://github.com/jonathanfjankowski/boleto-laravel/tree/master/exemplos">Examples</a></dt><dd><p>Examples of use</p>
+</dd>
+</dl>
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../pagador.html" class="btn btn-neutral float-left" title="Pagador" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="bancoob.html" class="btn btn-neutral float-right" title="Bancoob" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Jonathan Jankowski.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

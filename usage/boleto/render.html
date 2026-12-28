@@ -1,0 +1,253 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Render &mdash; Boleto Laravel 0.7.1 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=5a057da9"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Remessa" href="../remessa/index.html" />
+    <link rel="prev" title="Sicredi" href="sicredi.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            Boleto Laravel
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../install.html">Installation</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">Usage</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../beneficiario.html">Beneficiário</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../pagador.html">Pagador</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html">Boleto</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="bancoob.html">Bancoob</a></li>
+<li class="toctree-l3"><a class="reference internal" href="banrisul.html">Banrisul</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bancobrasil.html">Banco do Brasil</a></li>
+<li class="toctree-l3"><a class="reference internal" href="banconordeste.html">Banco do Nordeste</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bradesco.html">Bradesco</a></li>
+<li class="toctree-l3"><a class="reference internal" href="caixa.html">Caixa Econômica Federal</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hsbc.html">HSBC</a></li>
+<li class="toctree-l3"><a class="reference internal" href="itau.html">Itaú</a></li>
+<li class="toctree-l3"><a class="reference internal" href="santander.html">Santander</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sicredi.html">Sicredi</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Render</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#pdf">PDF</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#html">HTML</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../remessa/index.html">Remessa</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../retorno/index.html">Retorno</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../utilities.html">Utilities</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../license.html">License</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../support.html">Support</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">Boleto Laravel</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">Usage</a></li>
+          <li class="breadcrumb-item"><a href="index.html">Boleto</a></li>
+      <li class="breadcrumb-item active">Render</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/usage/boleto/render.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="render">
+<span id="id1"></span><h1>Render<a class="headerlink" href="#render" title="Link to this heading"></a></h1>
+<p>There are 2 ways to render the bill</p>
+<ol class="arabic simple">
+<li><p>In the <a class="reference internal" href="index.html#bill"><span class="std std-ref">Boleto</span></a> object itself there are the <code class="docutils literal notranslate"><span class="pre">renderPDF()</span></code> and <code class="docutils literal notranslate"><span class="pre">renderHTML()</span></code> methods that render it individual.</p></li>
+<li><p>Instantiating a rendering class by adding the desired amount of tickets and calling the <code class="docutils literal notranslate"><span class="pre">render()</span></code> method;</p></li>
+</ol>
+<p>See below the explanation of each one of them:</p>
+<section id="pdf">
+<span id="id2"></span><h2>PDF<a class="headerlink" href="#pdf" title="Link to this heading"></a></h2>
+<p>To render in PDF you first need a <a class="reference internal" href="index.html#bill"><span class="std std-ref">Boleto</span></a> instance.</p>
+<section id="render-individually">
+<h3>Render individually<a class="headerlink" href="#render-individually" title="Link to this heading"></a></h3>
+<div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderPDF</span><span class="p">(</span><span class="nv">$print</span> <span class="o">=</span> <span class="k">false</span><span class="p">,</span> <span class="nv">$instrucoes</span> <span class="o">=</span> <span class="k">true</span><span class="p">);</span>
+
+<span class="c1">// This will generate a PDF string</span>
+<span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderPDF</span><span class="p">();</span>
+
+<span class="c1">// If you want to show a print window after rendering pass true on the first argument</span>
+<span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderPDF</span><span class="p">(</span><span class="k">true</span><span class="p">);</span>
+
+<span class="c1">// If you want to hide the print instructions pass false in the second argument</span>
+<span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderPDF</span><span class="p">(</span><span class="k">false</span><span class="p">,</span> <span class="k">false</span><span class="p">);</span>
+</pre></div>
+</div>
+</section>
+<section id="render-multiple">
+<h3>Render multiple<a class="headerlink" href="#render-multiple" title="Link to this heading"></a></h3>
+<div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="nv">$pdf</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">JonathanFjankowski\LaravelBoleto\Boleto\Render\Pdf</span><span class="p">();</span>
+
+<span class="c1">// Add as many bills as you want.</span>
+<span class="nv">$pdf</span><span class="o">-&gt;</span><span class="na">addBoleto</span><span class="p">(</span><span class="nv">$boleto</span><span class="p">);</span>
+
+<span class="c1">// Or, Simply</span>
+<span class="nv">$pdf</span><span class="o">-&gt;</span><span class="na">addBoletos</span><span class="p">([</span>
+    <span class="nv">$boleto1</span><span class="p">,</span>
+    <span class="nv">$boleto2</span><span class="p">,</span>
+    <span class="nv">$boleto3</span><span class="p">,</span>
+<span class="p">]);</span>
+
+<span class="c1">// If you want to show a print window after rendering.</span>
+<span class="nv">$pdf</span><span class="o">-&gt;</span><span class="na">showPrint</span><span class="p">();</span>
+
+<span class="c1">// If you want to hide the print instructions.</span>
+<span class="nv">$pdf</span><span class="o">-&gt;</span><span class="na">hideInstrucoes</span><span class="p">();</span>
+
+<span class="c1">// To Render</span>
+<span class="nv">$pdf</span><span class="o">-&gt;</span><span class="na">gerarBoleto</span><span class="p">(</span><span class="nv">$dest</span> <span class="o">=</span> <span class="nx">self</span><span class="o">::</span><span class="na">OUTPUT_STANDARD</span><span class="p">,</span> <span class="nv">$save_path</span> <span class="o">=</span> <span class="k">null</span><span class="p">);</span>
+</pre></div>
+</div>
+<p><strong>Options available for PDF destinations:</strong></p>
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>Pdf::OUTPUT_STANDARD</p></td>
+<td><p>Return a PDF with headers.</p></td>
+</tr>
+<tr class="row-even"><td><p>Pdf::OUTPUT_DOWNLOAD</p></td>
+<td><p>Force download.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Pdf::OUTPUT_SAVE</p></td>
+<td><p>Save PDF on disk, require a second parameter with a <code class="docutils literal notranslate"><span class="pre">save_path</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p>Pdf::OUTPUT_STRING</p></td>
+<td><p>Return a PDF string.</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="html">
+<span id="id3"></span><h2>HTML<a class="headerlink" href="#html" title="Link to this heading"></a></h2>
+<p>To render in HTML you first need a <a class="reference internal" href="index.html#bill"><span class="std std-ref">Boleto</span></a> instance.</p>
+<section id="id4">
+<h3>Render individually<a class="headerlink" href="#id4" title="Link to this heading"></a></h3>
+<div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderHTML</span><span class="p">(</span><span class="nv">$print</span> <span class="o">=</span> <span class="k">false</span><span class="p">,</span> <span class="nv">$instrucoes</span> <span class="o">=</span> <span class="k">true</span><span class="p">);</span>
+
+<span class="c1">// This will generate a HTML string.</span>
+<span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderHTML</span><span class="p">();</span>
+
+<span class="c1">// If you want to show a print window after rendering pass true on the first argument.</span>
+<span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderHTML</span><span class="p">(</span><span class="k">true</span><span class="p">);</span>
+
+<span class="c1">// If you want to hide the print instructions pass false in the second argument.</span>
+<span class="nv">$boleto</span><span class="o">-&gt;</span><span class="na">renderHTML</span><span class="p">(</span><span class="k">false</span><span class="p">,</span> <span class="k">false</span><span class="p">);</span>
+</pre></div>
+</div>
+</section>
+<section id="id5">
+<h3>Render multiple<a class="headerlink" href="#id5" title="Link to this heading"></a></h3>
+<div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="nv">$html</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">JonathanFjankowski\LaravelBoleto\Boleto\Render\Html</span><span class="p">();</span>
+
+<span class="c1">// Add as many bills as you want</span>
+<span class="nv">$html</span><span class="o">-&gt;</span><span class="na">addBoleto</span><span class="p">(</span><span class="nv">$boleto</span><span class="p">);</span>
+
+<span class="c1">// Or, Simply</span>
+<span class="nv">$html</span><span class="o">-&gt;</span><span class="na">addBoletos</span><span class="p">([</span>
+    <span class="nv">$boleto1</span><span class="p">,</span>
+    <span class="nv">$boleto2</span><span class="p">,</span>
+    <span class="nv">$boleto3</span><span class="p">,</span>
+<span class="p">]);</span>
+
+<span class="c1">// If you want to show a print window after rendering.</span>
+<span class="nv">$html</span><span class="o">-&gt;</span><span class="na">showPrint</span><span class="p">();</span>
+
+<span class="c1">// If you want to hide the print instructions.</span>
+<span class="nv">$html</span><span class="o">-&gt;</span><span class="na">hideInstrucoes</span><span class="p">();</span>
+
+<span class="c1">// To Render, this will return a html string.</span>
+<span class="nv">$html</span><span class="o">-&gt;</span><span class="na">gerarBoleto</span><span class="p">();</span>
+
+<span class="c1">// Html also provides a ``carnê`` as a form of rendering.</span>
+<span class="nv">$html</span><span class="o">-&gt;</span><span class="na">gerarCarne</span><span class="p">();</span>
+</pre></div>
+</div>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="sicredi.html" class="btn btn-neutral float-left" title="Sicredi" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../remessa/index.html" class="btn btn-neutral float-right" title="Remessa" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Jonathan Jankowski.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
